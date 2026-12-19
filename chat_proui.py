@@ -25,7 +25,7 @@ class MainWindow(CTk):
         super().__init__()
         
         self.save_btn = None
-        self.geometry('400x300')
+        self.geometry('500x300')
         
         self.title("Chat Client")
         
